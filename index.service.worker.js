@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797814955|10434912';
+const CACHE_VERSION = '1797902193|11730077';
 /** @type {string} */
 const CACHE_PREFIX = 'Warehouse Rush-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
